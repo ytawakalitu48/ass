@@ -1,0 +1,22 @@
+footer {
+    background-color: black;
+    color: white;
+    padding-top: 100px;
+    padding-bottom: 20px;
+}
+footer ul li{
+    list-style-type: none;
+    text-align: left;
+    font-weight: lighter;
+    font-size: 17px;
+}
+footer img{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    float: left;
+}
+footer ul li{
+    text-align: center;
+    font-weight: bolder;
+}
